@@ -1,0 +1,32 @@
+# CamerTrust — Dépendances Python
+# Installer avec : pip install -r requirements.txt
+
+# ── API Framework ─────────────────────────────────────────────────────────────
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9        # Pour OAuth2PasswordRequestForm
+
+# ── Base de données ───────────────────────────────────────────────────────────
+sqlalchemy==2.0.35
+psycopg2-binary==2.9.9          # Driver PostgreSQL
+alembic==1.13.2                 # Migrations de schéma
+
+# ── Sécurité / Auth ───────────────────────────────────────────────────────────
+python-jose[cryptography]==3.3.0   # JWT
+passlib[bcrypt]==1.7.4             # Hash des mots de passe
+
+# ── ML / Data ─────────────────────────────────────────────────────────────────
+scikit-learn==1.5.2
+xgboost==2.1.1
+joblib==1.4.2
+numpy==1.26.4
+pandas==2.2.2
+
+# ── Configuration ─────────────────────────────────────────────────────────────
+python-dotenv==1.0.1
+
+# ── Tests ────────────────────────────────────────────────────────────────────
+pytest==8.3.3
+pytest-asyncio==0.24.0
+httpx==0.27.2                   # Client HTTP pour TestClient FastAPI
+locust==2.31.5
